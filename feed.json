@@ -1,45 +1,45 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "sky": {
-  "ar": "القمر في برج الثور ويقترب من البدر، فيحمل الأحد هدوءاً وثباتاً، ويتناغم مع المريخ في العذراء. الشمس في آخر أيام القوس على وفاق مع المشتري، والمشتري وأورانوس في حالة تراجع.",
-  "en": "The Moon in Taurus, growing towards full, gives this Sunday a calm, steady feel and works in harmony with Mars in Virgo. The Sun, in the last days of Sagittarius, is on good terms with Jupiter, while Jupiter and Uranus are retrograde.",
-  "fr": "La Lune en Taureau, qui grossit vers la pleine lune, donne à ce dimanche un ton calme et stable, en harmonie avec Mars en Vierge. Le Soleil, dans les derniers jours du Sagittaire, s’accorde avec Jupiter, tandis que Jupiter et Uranus sont rétrogrades."
+  "ar": "يبدأ الأسبوع والقمر في برج الثور، فيميل الاثنين إلى الهدوء والعمل المتأنّي، لكن تربيعه مع المشتري يغري بالمبالغة في الوعود. الشمس في تربيع مع نبتون فتأكّد من التفاصيل، ومساءً تدخل الشمس برج الجدي مع الانقلاب الشتوي، أطول ليلة في السنة.",
+  "en": "The week opens with the Moon in Taurus, so Monday leans towards calm, patient work, though its square with Jupiter tempts people to promise too much. The Sun squares Neptune, so check the details, and in the evening the Sun enters Capricorn at the winter solstice, the longest night of the year.",
+  "fr": "La semaine s'ouvre avec la Lune en Taureau : ce lundi penche vers le calme et le travail patient, même si son carré avec Jupiter pousse à trop promettre. Le Soleil forme un carré avec Neptune, alors vérifiez les détails, et le soir le Soleil entre en Capricorne au solstice d'hiver, la nuit la plus longue de l'année."
  },
  "signs": [
   {
    "key": "aries",
    "ar": {
     "name": "برج الحمل",
-    "text": "الشمس على وفاق مع المشتري تملأ يومك تفاؤلاً وحماساً. في العمل تخطّط بهدوء لخطوتك المقبلة، وفي الحب كلمة دافئة تُسعد من تحب. نصيحة: خصّص وقتاً لمشوار ممتع مع العائلة."
+    "text": "بداية أسبوع هادئة تساعدك على ترتيب أمورك المالية. لا تعد بأكثر مما تستطيع، فالقمر في تربيع مع المشتري. نصيحة: دوّن أهدافك للسنة الجديدة هذا المساء."
    },
    "en": {
     "name": "Aries",
-    "text": "With the Sun in harmony with Jupiter, your day is full of optimism and enthusiasm. At work you calmly plan your next step, and in love a warm word brings joy to someone you love. Tip: make time for a fun outing with the family."
+    "text": "A quiet start to the week helps you sort out your finances. Don't promise more than you can deliver, as the Moon squares Jupiter. Tip: write down your goals for the new year this evening."
    },
    "fr": {
     "name": "Bélier",
-    "text": "Avec le Soleil en harmonie avec Jupiter, votre journée déborde d’optimisme et d’enthousiasme. Au travail, vous préparez calmement votre prochaine étape, et en amour, un mot chaleureux fait plaisir à l’être aimé. Conseil : prévoyez une sortie agréable en famille."
+    "text": "Un début de semaine calme vous aide à mettre de l'ordre dans vos finances. Ne promettez pas plus que vous ne pouvez tenir, car la Lune est en carré avec Jupiter. Conseil : notez ce soir vos objectifs pour la nouvelle année."
    },
-   "lucky_number": 9,
+   "lucky_number": 7,
    "lucky_color": {
-    "ar": "أحمر",
-    "en": "Red",
-    "fr": "Rouge"
+    "ar": "برتقالي",
+    "en": "Orange",
+    "fr": "Orange"
    }
   },
   {
    "key": "taurus",
    "ar": {
     "name": "برج الثور",
-    "text": "القمر في برجك يمنحك راحة وثقة، ويتناغم مع المريخ فيزيد طاقتك وإبداعك. وفي الحب حاول أن تلتقي مع الشريك في منتصف الطريق. نصيحة: دلّل نفسك بفنجان قهوة على مهل."
+    "text": "القمر في برجك يمنحك ثقة وحضوراً، والناس يستمعون إليك. انتبه فقط إلى العناد في نقاش عائلي. نصيحة: امنح نفسك استراحة قصيرة بعد الظهر."
    },
    "en": {
     "name": "Taurus",
-    "text": "The Moon in your sign gives you comfort and confidence, and its link with Mars boosts your energy and creativity. In love, try to meet your partner halfway. Tip: treat yourself to a slow cup of coffee."
+    "text": "The Moon in your sign gives you confidence and presence, and people listen to you. Just watch out for stubbornness in a family discussion. Tip: give yourself a short break in the afternoon."
    },
    "fr": {
     "name": "Taureau",
-    "text": "La Lune dans votre signe vous apporte confort et confiance, et son lien avec Mars stimule votre énergie et votre créativité. En amour, essayez de faire un pas vers votre partenaire. Conseil : offrez-vous un café en prenant votre temps."
+    "text": "La Lune dans votre signe vous donne assurance et présence, et l'on vous écoute. Méfiez-vous seulement de l'entêtement lors d'une discussion familiale. Conseil : accordez-vous une courte pause dans l'après-midi."
    },
    "lucky_number": 6,
    "lucky_color": {
@@ -52,17 +52,17 @@
    "key": "gemini",
    "ar": {
     "name": "برج الجوزاء",
-    "text": "تكثر اللقاءات والأحاديث مع المقرّبين اليوم، فاستمع جيداً قبل أن تقرّر. فكرة قديمة تعود إلى ذهنك وتستحق نظرة ثانية، وفي الحب الصراحة تقرّب المسافات. نصيحة: اتصل بصديق لم تحدّثه منذ مدة."
+    "text": "يوم مناسب للراحة والتفكير بعيداً عن الضجيج. فكرة تنضج في رأسك ولا داعي للإعلان عنها بعد. نصيحة: نم باكراً الليلة لتستعيد طاقتك."
    },
    "en": {
     "name": "Gemini",
-    "text": "Meetings and conversations with people close to you pick up today, so listen well before you decide. An old idea comes back to mind and deserves a second look, and in love honesty brings you closer. Tip: call a friend you haven’t spoken to in a while."
+    "text": "A good day to rest and think away from the noise. An idea is ripening in your mind, and there's no need to announce it yet. Tip: go to bed early tonight to recharge."
    },
    "fr": {
     "name": "Gémeaux",
-    "text": "Rencontres et conversations avec vos proches se multiplient aujourd’hui : écoutez bien avant de décider. Une vieille idée vous revient et mérite un second regard, et en amour, la franchise vous rapproche. Conseil : appelez un ami à qui vous n’avez pas parlé depuis longtemps."
+    "text": "Une bonne journée pour vous reposer et réfléchir loin du bruit. Une idée mûrit dans votre esprit, inutile de l'annoncer tout de suite. Conseil : couchez-vous tôt ce soir pour recharger vos batteries."
    },
-   "lucky_number": 5,
+   "lucky_number": 3,
    "lucky_color": {
     "ar": "أصفر",
     "en": "Yellow",
@@ -73,15 +73,15 @@
    "key": "cancer",
    "ar": {
     "name": "برج السرطان",
-    "text": "الأصدقاء يملؤون يومك بالضحك والدعم. لديك طاقة جيدة لإنجاز المشاوير الصغيرة وترتيب أمورك، وفي الحب لفتة بسيطة تقول الكثير. نصيحة: ادعُ أحبّاءك إلى سهرة في البيت."
+    "text": "الأصدقاء والزملاء يقفون إلى جانبك اليوم، وقد يصلك عرض للمشاركة في مشروع جماعي. اقرأ التفاصيل قبل أن توافق. نصيحة: ردّ على الرسائل المؤجلة."
    },
    "en": {
     "name": "Cancer",
-    "text": "Friends fill your day with laughter and support. You have good energy for small errands and getting your affairs in order, and in love a simple gesture says a lot. Tip: invite your loved ones over for an evening at home."
+    "text": "Friends and colleagues are on your side today, and you may be invited to join a group project. Read the details before you agree. Tip: answer the messages you've been putting off."
    },
    "fr": {
     "name": "Cancer",
-    "text": "Les amis remplissent votre journée de rires et de soutien. Vous avez de l’énergie pour les petites courses et pour mettre de l’ordre dans vos affaires, et en amour, un simple geste en dit long. Conseil : invitez vos proches pour une soirée à la maison."
+    "text": "Amis et collègues sont de votre côté aujourd'hui, et l'on pourrait vous proposer de rejoindre un projet collectif. Lisez les détails avant d'accepter. Conseil : répondez aux messages que vous repoussez."
    },
    "lucky_number": 2,
    "lucky_color": {
@@ -94,15 +94,15 @@
    "key": "leo",
    "ar": {
     "name": "برج الأسد",
-    "text": "المشتري في برجك والشمس على وفاق معه، فثقتك بنفسك في أعلى مستوياتها. قد يلفت عملك الأنظار، وفي الحب دفء وكرم متبادل. نصيحة: شارك فرحك مع من حولك."
+    "text": "عينك على العمل والسمعة اليوم، ومسؤول قد يطلب رأيك. القمر في تربيع مع المشتري في برجك فلا تبالغ في تقدير الوقت المتاح. نصيحة: قسّم المهمة الكبيرة إلى خطوات."
    },
    "en": {
     "name": "Leo",
-    "text": "Jupiter is in your sign and the Sun is in harmony with it, so your self-confidence is at its peak. Your work may catch people’s attention, and in love there is warmth and generosity on both sides. Tip: share your joy with those around you."
+    "text": "Your focus is on work and reputation today, and someone in charge may ask your opinion. The Moon squares Jupiter in your sign, so don't overestimate the time you have. Tip: break the big task into steps."
    },
    "fr": {
     "name": "Lion",
-    "text": "Jupiter est dans votre signe et le Soleil s’accorde avec lui : votre confiance est au plus haut. Votre travail pourrait attirer l’attention, et en amour, chaleur et générosité sont partagées. Conseil : partagez votre joie avec votre entourage."
+    "text": "Votre attention se porte sur le travail et votre réputation, et un responsable pourrait vous demander votre avis. La Lune est en carré avec Jupiter dans votre signe, alors ne surestimez pas le temps disponible. Conseil : découpez la grande tâche en étapes."
    },
    "lucky_number": 1,
    "lucky_color": {
@@ -115,17 +115,17 @@
    "key": "virgo",
    "ar": {
     "name": "برج العذراء",
-    "text": "المريخ في برجك على وفاق مع القمر يمنحك نشاطاً وتركيزاً. تُنهي ما بدأته بسهولة وتشعر بالرضا، وفي الحب نزهة قصيرة تجدد الأجواء. نصيحة: لا تُثقل يوم الأحد بالمهام."
+    "text": "تتوق إلى أفق جديد، وقد تخطّط لرحلة أو دورة تدريبية في السنة المقبلة. المريخ في برجك يعطيك العزيمة لتبدأ. نصيحة: حدّد الموعد ولا تؤجّله."
    },
    "en": {
     "name": "Virgo",
-    "text": "Mars in your sign, in harmony with the Moon, gives you energy and focus. You easily finish what you started and feel satisfied, and in love a short outing refreshes the mood. Tip: don’t overload your Sunday with chores."
+    "text": "You long for new horizons and may plan a trip or a course for next year. Mars in your sign gives you the drive to start. Tip: set the date rather than putting it off."
    },
    "fr": {
     "name": "Vierge",
-    "text": "Mars dans votre signe, en harmonie avec la Lune, vous donne énergie et concentration. Vous terminez facilement ce que vous avez commencé, et en amour, une courte balade renouvelle l’ambiance. Conseil : ne surchargez pas votre dimanche de tâches."
+    "text": "Vous rêvez de nouveaux horizons et pourriez prévoir un voyage ou une formation pour l'an prochain. Mars dans votre signe vous donne l'élan de commencer. Conseil : fixez la date au lieu de la repousser."
    },
-   "lucky_number": 7,
+   "lucky_number": 5,
    "lucky_color": {
     "ar": "كحلي",
     "en": "Navy blue",
@@ -136,19 +136,19 @@
    "key": "libra",
    "ar": {
     "name": "برج الميزان",
-    "text": "يوم مناسب للصبر والتفاهم في علاقاتك. ما تبنيه اليوم بهدوء يدوم طويلاً، وفي الحب حديث عميق يقرّبكما أكثر. نصيحة: امنح الآخرين فرصة ليعبّروا عن أنفسهم."
+    "text": "أمور مشتركة كالمال أو الالتزامات تحتاج إلى حديث صريح. الهدوء يساعدك على الوصول إلى اتفاق عادل. نصيحة: راجع فاتورة أو حساباً قبل الدفع."
    },
    "en": {
     "name": "Libra",
-    "text": "A good day for patience and understanding in your relationships. What you build calmly today will last, and in love a deep conversation brings you closer. Tip: give others the chance to express themselves."
+    "text": "Shared matters such as money or commitments need an open conversation. Staying calm helps you reach a fair deal. Tip: check a bill or an account before you pay."
    },
    "fr": {
     "name": "Balance",
-    "text": "Une bonne journée pour la patience et la compréhension dans vos relations. Ce que vous construisez calmement aujourd’hui durera, et en amour, une conversation profonde vous rapproche. Conseil : laissez aux autres la chance de s’exprimer."
+    "text": "Des questions communes, comme l'argent ou les engagements, demandent une discussion franche. Le calme vous aide à trouver un accord équitable. Conseil : vérifiez une facture ou un compte avant de payer."
    },
    "lucky_number": 4,
    "lucky_color": {
-    "ar": "وردي",
+    "ar": "زهري",
     "en": "Pink",
     "fr": "Rose"
    }
@@ -157,15 +157,15 @@
    "key": "scorpio",
    "ar": {
     "name": "برج العقرب",
-    "text": "الزهرة في برجك تزيدك جاذبية وحضوراً. الشريك أو أحد المقرّبين يحتاج إلى اهتمامك اليوم، وفي العمل التعاون يوصلك أبعد. نصيحة: استمع أكثر مما تتكلّم."
+    "text": "الشريك أو شخص قريب يحتاج إلى اهتمامك اليوم، والقمر في البرج المقابل لبرجك يجعل العلاقة محور يومك. استمع أكثر مما تتكلم. نصيحة: اقترح عشاءً بسيطاً معاً."
    },
    "en": {
     "name": "Scorpio",
-    "text": "Venus in your sign adds to your charm and presence. Your partner or someone close needs your attention today, and at work teamwork takes you further. Tip: listen more than you speak."
+    "text": "Your partner or someone close needs your attention today, and the Moon in your opposite sign puts relationships at the centre of your day. Listen more than you speak. Tip: suggest a simple dinner together."
    },
    "fr": {
     "name": "Scorpion",
-    "text": "Vénus dans votre signe renforce votre charme et votre présence. Votre partenaire ou un proche a besoin de votre attention aujourd’hui, et au travail, la collaboration vous mène plus loin. Conseil : écoutez plus que vous ne parlez."
+    "text": "Votre partenaire ou un proche a besoin de votre attention aujourd'hui, et la Lune dans le signe opposé au vôtre place les relations au centre de la journée. Écoutez plus que vous ne parlez. Conseil : proposez un dîner simple à deux."
    },
    "lucky_number": 8,
    "lucky_color": {
@@ -178,17 +178,17 @@
    "key": "sagittarius",
    "ar": {
     "name": "برج القوس",
-    "text": "آخر أيام موسمك والشمس على وفاق مع المشتري، فالحظ يبتسم لك. تبدأ أفكاراً جديدة بحماس، وفي الحب مفاجأة صغيرة ترسم البسمة. نصيحة: ودّع موسمك بنشاط تحبه."
+    "text": "آخر يوم للشمس في برجك، فاختم هذه المرحلة بترتيب مهامك اليومية وصحتك. الشمس في تربيع مع نبتون فلا توقّع على شيء غير واضح. نصيحة: امشِ نصف ساعة."
    },
    "en": {
     "name": "Sagittarius",
-    "text": "It’s the last days of your season and the Sun is in harmony with Jupiter, so luck smiles on you. You start new ideas with enthusiasm, and in love a small surprise brings a smile. Tip: say goodbye to your season with an activity you love."
+    "text": "It's the Sun's last day in your sign, so close this chapter by putting your daily tasks and health in order. The Sun squares Neptune, so don't sign anything unclear. Tip: take a half-hour walk."
    },
    "fr": {
     "name": "Sagittaire",
-    "text": "Ce sont les derniers jours de votre saison et le Soleil s’accorde avec Jupiter : la chance vous sourit. Vous lancez de nouvelles idées avec enthousiasme, et en amour, une petite surprise vous fait sourire. Conseil : dites au revoir à votre saison avec une activité que vous aimez."
+    "text": "C'est le dernier jour du Soleil dans votre signe : terminez ce chapitre en organisant vos tâches et votre santé. Le Soleil est en carré avec Neptune, alors ne signez rien de flou. Conseil : marchez une demi-heure."
    },
-   "lucky_number": 3,
+   "lucky_number": 9,
    "lucky_color": {
     "ar": "بنفسجي",
     "en": "Purple",
@@ -199,15 +199,15 @@
    "key": "capricorn",
    "ar": {
     "name": "برج الجدي",
-    "text": "موسمك يقترب، والقمر في الثور يمنحك يوماً مريحاً وممتعاً. وقت جميل للهوايات والإبداع، وفي الحب لحظات هادئة وصادقة. نصيحة: جرّب شيئاً جديداً بعيداً عن الروتين."
+    "text": "الليلة تدخل الشمس برجك وتبدأ سنتك الشخصية الجديدة. اليوم مناسب للإبداع والمتعة وقضاء الوقت مع الأولاد. نصيحة: احتفل بالانقلاب الشتوي بشيء صغير يسعدك."
    },
    "en": {
     "name": "Capricorn",
-    "text": "Your season is approaching, and the Moon in Taurus gives you a relaxing, enjoyable day. It’s a lovely time for hobbies and creativity, and in love there are calm, sincere moments. Tip: try something new, away from your routine."
+    "text": "Tonight the Sun enters your sign and your personal new year begins. Today suits creativity, fun and time with children. Tip: mark the winter solstice with a small treat."
    },
    "fr": {
     "name": "Capricorne",
-    "text": "Votre saison approche, et la Lune en Taureau vous offre une journée détendue et agréable. C’est un beau moment pour les loisirs et la créativité, et en amour, les instants sont calmes et sincères. Conseil : essayez quelque chose de nouveau, loin de la routine."
+    "text": "Ce soir le Soleil entre dans votre signe et votre nouvelle année personnelle commence. La journée se prête à la créativité, au plaisir et au temps passé avec les enfants. Conseil : célébrez le solstice d'hiver par un petit plaisir."
    },
    "lucky_number": 10,
    "lucky_color": {
@@ -220,15 +220,15 @@
    "key": "aquarius",
    "ar": {
     "name": "برج الدلو",
-    "text": "البيت والعائلة في قلب اهتمامك اليوم. قد تعيد النظر في خطة قديمة وتجد لها طريقاً أفضل، وفي الحب أمسية عائلية دافئة. نصيحة: رتّب ركناً في بيتك يريحك."
+    "text": "البيت والعائلة في صدارة اهتمامك، وقد تفكّر في تجديد زاوية في المنزل. كلمة لطيفة تحلّ خلافاً قديماً. نصيحة: اتصل بأحد والديك."
    },
    "en": {
     "name": "Aquarius",
-    "text": "Home and family are at the heart of your attention today. You may rethink an old plan and find a better way forward, and in love a warm family evening awaits. Tip: arrange a corner of your home that makes you feel at ease."
+    "text": "Home and family come first today, and you may think about refreshing a corner of the house. A kind word settles an old disagreement. Tip: call one of your parents."
    },
    "fr": {
     "name": "Verseau",
-    "text": "La maison et la famille sont au cœur de vos préoccupations aujourd’hui. Vous pourriez revoir un ancien projet et lui trouver une meilleure voie, et en amour, une soirée familiale chaleureuse vous attend. Conseil : aménagez un coin de votre maison où vous vous sentez bien."
+    "text": "La maison et la famille passent en premier, et vous pourriez penser à rafraîchir un coin du logement. Un mot gentil apaise un vieux désaccord. Conseil : appelez l'un de vos parents."
    },
    "lucky_number": 11,
    "lucky_color": {
@@ -241,21 +241,21 @@
    "key": "pisces",
    "ar": {
     "name": "برج الحوت",
-    "text": "أحاديث لطيفة ورسائل تفرحك طوال اليوم. العمل مع الآخرين يأتي بنتائج جيدة، وفي الحب تفاهم بالنظرة قبل الكلمة. نصيحة: اكتب أفكارك في دفتر قبل أن تنساها."
+    "text": "يوم مليء بالمكالمات والرسائل والمشاوير القصيرة. انتبه للتفاصيل لأن الشمس في تربيع مع نبتون. نصيحة: أعد قراءة الرسالة المهمة قبل إرسالها."
    },
    "en": {
     "name": "Pisces",
-    "text": "Pleasant conversations and messages cheer you up all day. Working with others brings good results, and in love you understand each other with a look before a word. Tip: write your ideas in a notebook before you forget them."
+    "text": "A day full of calls, messages and short errands. Pay attention to the details, as the Sun squares Neptune. Tip: reread the important message before sending it."
    },
    "fr": {
     "name": "Poissons",
-    "text": "Des conversations agréables et des messages vous réjouissent toute la journée. Travailler avec les autres donne de bons résultats, et en amour, un regard suffit avant les mots. Conseil : notez vos idées dans un carnet avant de les oublier."
+    "text": "Une journée remplie d'appels, de messages et de petites courses. Soyez attentif aux détails, car le Soleil est en carré avec Neptune. Conseil : relisez le message important avant de l'envoyer."
    },
-   "lucky_number": 12,
+   "lucky_number": 3,
    "lucky_color": {
-    "ar": "أزرق بحري",
-    "en": "Sea blue",
-    "fr": "Bleu océan"
+    "ar": "أخضر بحري",
+    "en": "Sea green",
+    "fr": "Vert d’eau"
    }
   }
  ]
