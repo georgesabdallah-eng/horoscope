@@ -1,47 +1,47 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "sky": {
-  "ar": "القمر في الجوزاء يقترب من البدر ويقابل عطارد، فتكثر الآراء والأحاديث. تناغم عطارد مع المشتري في ذروته ويحمل أخباراً سارّة، لكن الشمس في تربيع دقيق مع نبتون، فلا تصدّق كل ما تسمعه قبل أن تتأكد.",
-  "en": "The Moon in Gemini, almost full, faces Mercury, so opinions and conversations multiply. Mercury's harmony with Jupiter is at its peak and brings good news, but the Sun is in an exact square with Neptune, so check what you hear before you believe it.",
-  "fr": "La Lune en Gémeaux, presque pleine, fait face à Mercure : les avis et les conversations se multiplient. L'harmonie entre Mercure et Jupiter est à son sommet et apporte de bonnes nouvelles, mais le Soleil est en carré exact avec Neptune, alors vérifiez ce que vous entendez avant d'y croire."
+  "ar": "بدر في برج السرطان فجر الخميس، ليلة عيد الميلاد، يضع البيت والعائلة والمشاعر في الواجهة مقابل الشمس في الجدي والعمل. تربيع القمر مع زحل يطلب الصبر مع الضغوط، وتناغمه مع المريخ يساعد على إنجاز التحضيرات.",
+  "en": "A Full Moon in Cancer early on Thursday, Christmas Eve, puts home, family and feelings in the spotlight, opposite the Sun in Capricorn and work. The Moon's square with Saturn asks for patience under pressure, and its harmony with Mars helps you get the preparations done.",
+  "fr": "Une pleine lune en Cancer à l'aube de ce jeudi, veille de Noël, met en lumière la maison, la famille et les émotions, face au Soleil en Capricorne et au travail. Le carré Lune-Saturne demande de la patience face aux pressions, et l'harmonie Lune-Mars aide à finir les préparatifs."
  },
  "signs": [
   {
    "key": "aries",
    "ar": {
     "name": "برج الحمل",
-    "text": "رسالة أو خبر يحمّسك، لكن نبتون في برجك قد يجعل الصورة ضبابية. تأكّد من المواعيد قبل أن تخرج. نصيحة: أكّد حجوزات العيد اليوم."
+    "text": "البدر يضع البيت في مواجهة العمل، وزحل في برجك يجعلك تشعر بثقل المسؤوليات. اختر العائلة الليلة. نصيحة: أطفئ هاتف العمل بعد الظهر."
    },
    "en": {
     "name": "Aries",
-    "text": "A message or piece of news gets you excited, but Neptune in your sign may blur the picture. Check times before you head out. Tip: confirm your holiday bookings today."
+    "text": "The Full Moon sets home against work, and Saturn in your sign makes your responsibilities feel heavy. Choose family tonight. Tip: switch off your work phone in the afternoon."
    },
    "fr": {
     "name": "Bélier",
-    "text": "Un message ou une nouvelle vous enthousiasme, mais Neptune dans votre signe peut brouiller l'image. Vérifiez les horaires avant de sortir. Conseil : confirmez aujourd'hui vos réservations des fêtes."
+    "text": "La pleine lune oppose maison et travail, et Saturne dans votre signe alourdit vos responsabilités. Choisissez la famille ce soir. Conseil : éteignez le téléphone professionnel l'après-midi."
    },
-   "lucky_number": 5,
+   "lucky_number": 4,
    "lucky_color": {
-    "ar": "مرجاني",
-    "en": "Coral",
-    "fr": "Corail"
+    "ar": "أحمر",
+    "en": "Red",
+    "fr": "Rouge"
    }
   },
   {
    "key": "taurus",
    "ar": {
     "name": "برج الثور",
-    "text": "يوم مناسب لترتيب المصاريف قبل نهاية السنة. صديق قد يقترح عليك فرصة عمل جانبية، فادرسها بهدوء. نصيحة: احتفظ بإيصالات مشترياتك."
+    "text": "تكثر الزيارات والمكالمات، والبدر يكشف لك حقيقة أمر كنت تتساءل عنه. كن لطيفاً مع الجيران والأقارب. نصيحة: هنّئ من غاب عنك هذه السنة."
    },
    "en": {
     "name": "Taurus",
-    "text": "A good day to sort out spending before the end of the year. A friend may suggest a side job, so think it over calmly. Tip: keep the receipts for your purchases."
+    "text": "Visits and calls multiply, and the Full Moon shows you the truth about something you'd been wondering about. Be kind to neighbours and relatives. Tip: send greetings to someone you missed this year."
    },
    "fr": {
     "name": "Taureau",
-    "text": "Une bonne journée pour mettre de l'ordre dans vos dépenses avant la fin de l'année. Un ami pourrait vous proposer un travail d'appoint, réfléchissez-y calmement. Conseil : gardez les reçus de vos achats."
+    "text": "Les visites et les appels se multiplient, et la pleine lune vous révèle la vérité sur une question qui vous intriguait. Soyez aimable avec voisins et proches. Conseil : adressez vos vœux à quelqu'un que vous n'avez pas vu cette année."
    },
-   "lucky_number": 4,
+   "lucky_number": 6,
    "lucky_color": {
     "ar": "أخضر",
     "en": "Green",
@@ -52,17 +52,17 @@
    "key": "gemini",
    "ar": {
     "name": "برج الجوزاء",
-    "text": "القمر في برجك يقترب من البدر، فمشاعرك واضحة وقوية. نقاش مع الشريك يحتاج إلى أن تستمع لرأيه حتى النهاية. نصيحة: لا تحسم أمراً مهماً قبل الغد."
+    "text": "البدر في قطاع المال يدعوك إلى مراجعة مصاريف العيد. هدية بسيطة من القلب أجمل من هدية غالية. نصيحة: التزم بالميزانية التي حدّدتها."
    },
    "en": {
     "name": "Gemini",
-    "text": "The Moon in your sign is almost full, so your feelings are clear and strong. A discussion with your partner needs you to hear them out. Tip: don't settle anything important before tomorrow."
+    "text": "The Full Moon in your money sector asks you to review your holiday spending. A simple gift from the heart beats an expensive one. Tip: stick to the budget you set."
    },
    "fr": {
     "name": "Gémeaux",
-    "text": "La Lune dans votre signe est presque pleine, et vos sentiments sont clairs et forts. Une discussion avec votre partenaire demande de l'écouter jusqu'au bout. Conseil : ne tranchez rien d'important avant demain."
+    "text": "La pleine lune dans votre secteur financier vous invite à revoir les dépenses des fêtes. Un cadeau simple et sincère vaut mieux qu'un cadeau coûteux. Conseil : tenez-vous au budget fixé."
    },
-   "lucky_number": 3,
+   "lucky_number": 5,
    "lucky_color": {
     "ar": "أصفر",
     "en": "Yellow",
@@ -73,36 +73,36 @@
    "key": "cancer",
    "ar": {
     "name": "برج السرطان",
-    "text": "الليلة يدخل القمر برجك ويكتمل بدراً، فتشعر بأن عواطفك على السطح. خذ اليوم بهدوء وأنهِ الأعمال الصغيرة. نصيحة: جهّز ملابس العيد مسبقاً."
+    "text": "البدر في برجك، فمشاعرك في ذروتها وحضورك يملأ المكان. علاقة مهمة تتّضح الليلة، فعبّر عمّا تحتاجه بصدق. نصيحة: اعتنِ بنفسك وسط الزحمة."
    },
    "en": {
     "name": "Cancer",
-    "text": "Tonight the Moon enters your sign and turns full, so your emotions are close to the surface. Take the day calmly and finish the small jobs. Tip: get your holiday clothes ready in advance."
+    "text": "The Full Moon is in your sign, so your feelings peak and your presence fills the room. An important relationship becomes clearer tonight, so say honestly what you need. Tip: look after yourself amid the bustle."
    },
    "fr": {
     "name": "Cancer",
-    "text": "Cette nuit, la Lune entre dans votre signe et devient pleine : vos émotions sont à fleur de peau. Prenez la journée calmement et terminez les petites tâches. Conseil : préparez à l'avance vos tenues des fêtes."
+    "text": "La pleine lune est dans votre signe : vos émotions culminent et votre présence emplit la pièce. Une relation importante s'éclaircit ce soir, dites sincèrement ce dont vous avez besoin. Conseil : prenez soin de vous au milieu de l'agitation."
    },
    "lucky_number": 2,
    "lucky_color": {
-    "ar": "فضي",
-    "en": "Silver",
-    "fr": "Argent"
+    "ar": "أبيض",
+    "en": "White",
+    "fr": "Blanc"
    }
   },
   {
    "key": "leo",
    "ar": {
     "name": "برج الأسد",
-    "text": "المشتري في برجك يستقبل خبراً جيداً من عطارد، وقد تُفتح لك فرصة اجتماعية أو مهنية. الأصدقاء متحمّسون لخططك. نصيحة: نظّم لقاءً صغيراً قبل العيد."
+    "text": "تحتاج إلى لحظات هادئة قبل سهرة العيد، فالبدر يحرّك ذكريات قديمة. المشتري في برجك يذكّرك بكل ما تشكر عليه. نصيحة: صلاة أو تأمل قصير يريحك."
    },
    "en": {
     "name": "Leo",
-    "text": "Jupiter in your sign receives good news from Mercury, and a social or work opportunity may open up. Your friends are excited about your plans. Tip: organise a small get-together before the holidays."
+    "text": "You need some quiet moments before the Christmas Eve gathering, as the Full Moon stirs old memories. Jupiter in your sign reminds you of all you have to be thankful for. Tip: a short prayer or moment of reflection will settle you."
    },
    "fr": {
     "name": "Lion",
-    "text": "Jupiter dans votre signe reçoit de bonnes nouvelles de Mercure, et une occasion sociale ou professionnelle pourrait s'ouvrir. Vos amis sont enthousiastes devant vos projets. Conseil : organisez une petite rencontre avant les fêtes."
+    "text": "Vous avez besoin de moments calmes avant le réveillon, car la pleine lune remue de vieux souvenirs. Jupiter dans votre signe vous rappelle tout ce pour quoi vous pouvez dire merci. Conseil : une courte prière ou méditation vous apaisera."
    },
    "lucky_number": 1,
    "lucky_color": {
@@ -115,15 +115,15 @@
    "key": "virgo",
    "ar": {
     "name": "برج العذراء",
-    "text": "العمل يطلب منك جهداً إضافياً قبل العطلة، والمريخ في برجك يعطيك القدرة على ذلك. لا تحمل همّ الجميع وحدك. نصيحة: اطلب المساعدة حين تحتاجها."
+    "text": "القمر يتناغم مع المريخ في برجك، فتنجز التحضيرات بسرعة ومهارة. الأصدقاء يتجمّعون حولك الليلة. نصيحة: اقبل المساعدة في المطبخ."
    },
    "en": {
     "name": "Virgo",
-    "text": "Work asks for extra effort before the break, and Mars in your sign gives you the strength for it. Don't carry everyone's load alone. Tip: ask for help when you need it."
+    "text": "The Moon works with Mars in your sign, so you get the preparations done quickly and well. Friends gather around you tonight. Tip: accept help in the kitchen."
    },
    "fr": {
     "name": "Vierge",
-    "text": "Le travail vous demande un effort supplémentaire avant les congés, et Mars dans votre signe vous en donne la force. Ne portez pas seul le fardeau de tous. Conseil : demandez de l'aide quand il le faut."
+    "text": "La Lune s'accorde avec Mars dans votre signe : vous menez les préparatifs vite et bien. Les amis se rassemblent autour de vous ce soir. Conseil : acceptez de l'aide en cuisine."
    },
    "lucky_number": 6,
    "lucky_color": {
@@ -136,36 +136,36 @@
    "key": "libra",
    "ar": {
     "name": "برج الميزان",
-    "text": "خبر من مسافر أو دعوة إلى مكان جديد يفرحك. الأجواء مناسبة للتخطيط لرحلة في السنة الجديدة. نصيحة: تأكّد من تفاصيل السفر مرتين."
+    "text": "البدر يضيء قطاع العمل والمكانة، وقد تسمع كلمة تقدير قبل العطلة. وازن بين الواجبات والعائلة. نصيحة: أنهِ العمل باكراً واستمتع بالسهرة."
    },
    "en": {
     "name": "Libra",
-    "text": "News from a traveller or an invitation to somewhere new makes you happy. The mood suits planning a trip for the new year. Tip: double-check your travel details."
+    "text": "The Full Moon lights up your work and status, and you may hear a word of appreciation before the break. Balance duties and family. Tip: finish work early and enjoy the evening."
    },
    "fr": {
     "name": "Balance",
-    "text": "Des nouvelles d'un voyageur ou une invitation vers un lieu nouveau vous réjouissent. L'ambiance se prête à planifier un voyage pour la nouvelle année. Conseil : vérifiez deux fois les détails du voyage."
+    "text": "La pleine lune éclaire votre travail et votre statut, et vous pourriez recevoir un mot de reconnaissance avant les congés. Équilibrez devoirs et famille. Conseil : terminez tôt et profitez de la soirée."
    },
    "lucky_number": 7,
    "lucky_color": {
-    "ar": "ليلكي",
-    "en": "Lilac",
-    "fr": "Lilas"
+    "ar": "زهري",
+    "en": "Pink",
+    "fr": "Rose"
    }
   },
   {
    "key": "scorpio",
    "ar": {
     "name": "برج العقرب",
-    "text": "حدسك قوي اليوم، والزهرة في برجك تجعل الآخرين يثقون بك. مسألة مالية مشتركة تقترب من الحلّ. نصيحة: اقرأ العقد بتمعّن قبل التوقيع."
+    "text": "البدر في برج مائي مثلك يفتح قلبك، والزهرة في برجك تجعلك محبوباً. ليلة مناسبة للتسامح والتقارب. نصيحة: اتصل بقريب بعيد."
    },
    "en": {
     "name": "Scorpio",
-    "text": "Your intuition is strong today, and Venus in your sign makes others trust you. A shared money matter is close to being solved. Tip: read the contract carefully before signing."
+    "text": "The Full Moon in a water sign like yours opens your heart, and Venus in your sign makes you well loved. A good night for forgiveness and closeness. Tip: call a relative who lives far away."
    },
    "fr": {
     "name": "Scorpion",
-    "text": "Votre intuition est forte aujourd'hui, et Vénus dans votre signe inspire confiance. Une question d'argent commune approche de sa solution. Conseil : lisez attentivement le contrat avant de signer."
+    "text": "La pleine lune dans un signe d'eau comme le vôtre ouvre votre cœur, et Vénus dans votre signe vous rend aimé. Une belle nuit pour le pardon et le rapprochement. Conseil : appelez un parent qui vit loin."
    },
    "lucky_number": 8,
    "lucky_color": {
@@ -178,17 +178,17 @@
    "key": "sagittarius",
    "ar": {
     "name": "برج القوس",
-    "text": "عطارد في برجك يقابل القمر، فالحوار مع الشريك أو شريك العمل في قلب يومك. كلماتك قوية فاخترها بلطف. نصيحة: اقترح حلاً وسطاً."
+    "text": "البدر يحرّك مسائل مشتركة كالمال أو الهدايا، فتحدّث بصراحة ولطف. عطارد في برجك يتناغم مع المشتري ويحمل خبراً سعيداً. نصيحة: لا تُقرض مالاً الليلة."
    },
    "en": {
     "name": "Sagittarius",
-    "text": "Mercury in your sign faces the Moon, so talks with your partner or business partner are at the heart of your day. Your words carry weight, so choose them kindly. Tip: suggest a middle ground."
+    "text": "The Full Moon stirs shared matters such as money or gifts, so speak frankly and kindly. Mercury in your sign is in harmony with Jupiter and brings happy news. Tip: don't lend money tonight."
    },
    "fr": {
     "name": "Sagittaire",
-    "text": "Mercure dans votre signe fait face à la Lune : le dialogue avec votre partenaire, en amour ou en affaires, est au cœur de la journée. Vos mots portent, choisissez-les avec douceur. Conseil : proposez un compromis."
+    "text": "La pleine lune remue des questions communes comme l'argent ou les cadeaux : parlez franchement et avec douceur. Mercure dans votre signe s'harmonise avec Jupiter et apporte une heureuse nouvelle. Conseil : ne prêtez pas d'argent ce soir."
    },
-   "lucky_number": 9,
+   "lucky_number": 3,
    "lucky_color": {
     "ar": "بنفسجي",
     "en": "Purple",
@@ -199,63 +199,63 @@
    "key": "capricorn",
    "ar": {
     "name": "برج الجدي",
-    "text": "تشعر بالمسؤولية تجاه كل شيء قبل العيد، لكن صحتك تأتي أولاً. رتّب جدولك واترك وقتاً للراحة. نصيحة: لا تقبل مهمة إضافية اليوم."
+    "text": "البدر في البرج المقابل لبرجك يضع الشريك والعلاقات في الواجهة. أعطِ من تحب وقتك واهتمامك الكامل الليلة. نصيحة: اترك العمل خارج البيت."
    },
    "en": {
     "name": "Capricorn",
-    "text": "You feel responsible for everything before the holidays, but your health comes first. Organise your schedule and leave time to rest. Tip: don't take on an extra task today."
+    "text": "The Full Moon in your opposite sign puts your partner and relationships in the spotlight. Give the people you love your time and full attention tonight. Tip: leave work outside the house."
    },
    "fr": {
     "name": "Capricorne",
-    "text": "Vous vous sentez responsable de tout avant les fêtes, mais votre santé passe en premier. Organisez votre emploi du temps et gardez du temps pour souffler. Conseil : n'acceptez pas de tâche supplémentaire aujourd'hui."
+    "text": "La pleine lune dans le signe opposé au vôtre met votre partenaire et vos relations en lumière. Offrez ce soir votre temps et votre pleine attention à ceux que vous aimez. Conseil : laissez le travail à la porte."
    },
    "lucky_number": 10,
    "lucky_color": {
-    "ar": "بني",
-    "en": "Brown",
-    "fr": "Marron"
+    "ar": "كريمي",
+    "en": "Cream",
+    "fr": "Crème"
    }
   },
   {
    "key": "aquarius",
    "ar": {
     "name": "برج الدلو",
-    "text": "يوم مرح وخفيف، والحب حاضر في التفاصيل الصغيرة. لعبة أو نشاط مع الأولاد يعيد إليك الحماس. نصيحة: أرسل رسالة لطيفة لمن تحب."
+    "text": "البدر يدعوك إلى الاهتمام بصحتك وروتينك وسط التحضيرات. لا تتعب نفسك أكثر من اللازم. نصيحة: نم ساعة إضافية قبل السهرة."
    },
    "en": {
     "name": "Aquarius",
-    "text": "A fun, light day, and love shows in the little things. A game or activity with the children brings back your enthusiasm. Tip: send a sweet message to someone you love."
+    "text": "The Full Moon asks you to look after your health and routine amid the preparations. Don't wear yourself out. Tip: get an extra hour of sleep before the evening."
    },
    "fr": {
     "name": "Verseau",
-    "text": "Une journée gaie et légère, et l'amour se niche dans les petits détails. Un jeu ou une activité avec les enfants vous redonne de l'entrain. Conseil : envoyez un mot doux à quelqu'un que vous aimez."
+    "text": "La pleine lune vous invite à soigner votre santé et votre rythme au milieu des préparatifs. Ne vous épuisez pas. Conseil : dormez une heure de plus avant la soirée."
    },
    "lucky_number": 11,
    "lucky_color": {
-    "ar": "أزرق سماوي",
-    "en": "Sky blue",
-    "fr": "Bleu ciel"
+    "ar": "فيروزي",
+    "en": "Turquoise",
+    "fr": "Turquoise"
    }
   },
   {
    "key": "pisces",
    "ar": {
     "name": "برج الحوت",
-    "text": "البيت والعائلة يأخذان معظم وقتك، وقد تختلف الآراء حول خطط العيد. لا تقبل بأمر لا يريحك فقط لإرضاء الجميع. نصيحة: قل رأيك بهدوء."
+    "text": "البدر في برج مائي مثلك يملأ ليلتك فرحاً ومحبة، والأولاد يضفون جوّاً خاصاً على العيد. أطلق العنان لإبداعك في الزينة أو الطبخ. نصيحة: التقط صوراً للذكرى."
    },
    "en": {
     "name": "Pisces",
-    "text": "Home and family take most of your time, and opinions may differ about holiday plans. Don't agree to something that doesn't suit you just to please everyone. Tip: say what you think, calmly."
+    "text": "The Full Moon in a water sign like yours fills your night with joy and love, and the children give the holiday a special feel. Let your creativity loose in the decorations or the cooking. Tip: take some photos to remember it."
    },
    "fr": {
     "name": "Poissons",
-    "text": "La maison et la famille occupent l'essentiel de votre temps, et les avis peuvent diverger sur les projets des fêtes. N'acceptez pas ce qui ne vous convient pas juste pour plaire à tous. Conseil : dites calmement ce que vous pensez."
+    "text": "La pleine lune dans un signe d'eau comme le vôtre remplit votre nuit de joie et d'amour, et les enfants donnent à la fête une saveur particulière. Laissez libre cours à votre créativité, en décoration ou en cuisine. Conseil : prenez des photos souvenirs."
    },
-   "lucky_number": 3,
+   "lucky_number": 7,
    "lucky_color": {
-    "ar": "أبيض",
-    "en": "White",
-    "fr": "Blanc"
+    "ar": "أخضر بحري",
+    "en": "Sea green",
+    "fr": "Vert d’eau"
    }
   }
  ]
