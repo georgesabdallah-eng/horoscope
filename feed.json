@@ -1,66 +1,66 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "sky": {
-  "ar": "عيد ميلاد مجيد! القمر في برج السرطان يجعل الجمعة يوماً عائلياً دافئاً تحكمه المشاعر واللمّة. مساءً يدخل عطارد برج الجدي فتصبح الأفكار أكثر عملية، ثم يدخل القمر برج الأسد قبيل منتصف الليل فيرتفع المزاج.",
-  "en": "Merry Christmas! The Moon in Cancer makes Friday a warm family day, led by feelings and togetherness. In the evening Mercury enters Capricorn, making thoughts more practical, and just before midnight the Moon enters Leo and spirits lift.",
-  "fr": "Joyeux Noël ! La Lune en Cancer fait de ce vendredi une journée familiale et chaleureuse, guidée par les émotions et les retrouvailles. Le soir, Mercure entre en Capricorne et les idées deviennent plus pratiques, puis la Lune entre en Lion juste avant minuit et l'humeur s'égaie."
+  "ar": "القمر في برج الأسد يمنح السبت جوّاً احتفالياً ورغبة في الفرح، ويتناغم مع زحل فيساعد على إكمال ما بدأناه. عطارد في الجدي في تربيع مع نبتون، فخذ الوعود والأخبار بحذر، وتقابل القمر مع بلوتو قد يُخرج مشاعر قوية.",
+  "en": "The Moon in Leo gives Saturday a festive feel and a wish to have fun, and its harmony with Saturn helps you finish what you started. Mercury in Capricorn squares Neptune, so treat promises and news with care, and the Moon's opposition to Pluto may bring strong feelings to the surface.",
+  "fr": "La Lune en Lion donne à ce samedi un air de fête et l'envie de s'amuser, et son harmonie avec Saturne aide à terminer ce qui a été commencé. Mercure en Capricorne est en carré avec Neptune, alors prenez promesses et nouvelles avec prudence, et l'opposition Lune-Pluton peut faire remonter des émotions fortes."
  },
  "signs": [
   {
    "key": "aries",
    "ar": {
     "name": "برج الحمل",
-    "text": "العيد يجمعك بالعائلة في البيت، واللحظات البسيطة هي الأجمل. لا تجعل نقاشاً صغيراً يفسد الجلسة. نصيحة: ساعد في تحضير المائدة."
+    "text": "القمر في الأسد يتناغم مع زحل في برجك، فتجمع بين المتعة والمسؤولية بسهولة. يوم مناسب لنزهة أو نشاط مع الأولاد. نصيحة: خطّط لعطلة نهاية السنة."
    },
    "en": {
     "name": "Aries",
-    "text": "Christmas brings you together with family at home, and the simple moments are the best. Don't let a small argument spoil the gathering. Tip: help set the table."
+    "text": "The Moon in Leo works with Saturn in your sign, so you mix fun and responsibility with ease. A good day for an outing or an activity with the children. Tip: plan your end-of-year break."
    },
    "fr": {
     "name": "Bélier",
-    "text": "Noël vous réunit en famille à la maison, et les moments simples sont les plus beaux. Ne laissez pas une petite dispute gâcher la réunion. Conseil : aidez à dresser la table."
+    "text": "La Lune en Lion s'accorde avec Saturne dans votre signe : vous conciliez plaisir et responsabilité sans peine. Une bonne journée pour une sortie ou une activité avec les enfants. Conseil : planifiez votre pause de fin d'année."
    },
-   "lucky_number": 9,
+   "lucky_number": 1,
    "lucky_color": {
-    "ar": "أحمر",
-    "en": "Red",
-    "fr": "Rouge"
+    "ar": "برتقالي",
+    "en": "Orange",
+    "fr": "Orange"
    }
   },
   {
    "key": "taurus",
    "ar": {
     "name": "برج الثور",
-    "text": "يومك مليء بالتهاني والزيارات القصيرة، وكلماتك اللطيفة تترك أثراً جميلاً. مساءً تفكّر في خطط عملية للسنة الجديدة. نصيحة: اكتب بطاقة معايدة بخط يدك."
+    "text": "البيت يحتاج إلى ترتيب بعد العيد، والعائلة تنتظر رأيك. لا تحمل المسؤوليات وحدك. نصيحة: أعد الأغراض إلى أماكنها بهدوء."
    },
    "en": {
     "name": "Taurus",
-    "text": "Your day is full of greetings and short visits, and your kind words leave a lasting mark. In the evening you think about practical plans for the new year. Tip: write a holiday card by hand."
+    "text": "The house needs tidying after Christmas, and the family is waiting for your opinion. Don't take on everything alone. Tip: calmly put things back in their place."
    },
    "fr": {
     "name": "Taureau",
-    "text": "Votre journée est remplie de vœux et de courtes visites, et vos mots gentils laissent une belle trace. Le soir, vous pensez à des projets concrets pour la nouvelle année. Conseil : écrivez une carte de vœux à la main."
+    "text": "La maison a besoin d'être rangée après Noël, et la famille attend votre avis. Ne prenez pas tout sur vous. Conseil : remettez calmement les choses à leur place."
    },
    "lucky_number": 6,
    "lucky_color": {
-    "ar": "أخضر",
-    "en": "Green",
-    "fr": "Vert"
+    "ar": "بيج",
+    "en": "Beige",
+    "fr": "Beige"
    }
   },
   {
    "key": "gemini",
    "ar": {
     "name": "برج الجوزاء",
-    "text": "تستمتع بالهدايا والطعام الطيب، لكن انتبه إلى مصروف الأيام المقبلة. عطارد حاكم برجك يدخل الجدي مساءً ويدعوك إلى الجدّية في المال. نصيحة: قدّم وقتك هدية لمن يحتاجه."
+    "text": "المكالمات والزيارات تكثر، لكن عطارد في تربيع مع نبتون فقد يحدث سوء فهم. وضّح ما تقصده جيداً. نصيحة: أكّد المواعيد كتابةً."
    },
    "en": {
     "name": "Gemini",
-    "text": "You enjoy the gifts and good food, but keep an eye on spending for the days ahead. Mercury, your ruler, enters Capricorn this evening and asks you to take money seriously. Tip: give your time as a gift to someone who needs it."
+    "text": "Calls and visits multiply, but Mercury squares Neptune, so a misunderstanding is possible. Make what you mean very clear. Tip: confirm plans in writing."
    },
    "fr": {
     "name": "Gémeaux",
-    "text": "Vous profitez des cadeaux et de la bonne table, mais surveillez les dépenses des jours à venir. Mercure, votre maître, entre en Capricorne ce soir et vous invite au sérieux côté argent. Conseil : offrez votre temps à quelqu'un qui en a besoin."
+    "text": "Les appels et les visites se multiplient, mais Mercure est en carré avec Neptune et un malentendu est possible. Exprimez clairement ce que vous voulez dire. Conseil : confirmez les rendez-vous par écrit."
    },
    "lucky_number": 5,
    "lucky_color": {
@@ -73,15 +73,15 @@
    "key": "cancer",
    "ar": {
     "name": "برج السرطان",
-    "text": "القمر في برجك يوم العيد، فأنت قلب اللمّة ومصدر الدفء للجميع. استقبل المحبة كما تعطيها. نصيحة: استمتع ولا تحمل همّ كل التفاصيل."
+    "text": "بعد العيد تفكّر في المال والمصاريف، وتجد طريقة ذكية لتنظيم الميزانية. ثق بقيمتك ولا تقلّل من شأن نفسك. نصيحة: سجّل مصاريف الأسبوع."
    },
    "en": {
     "name": "Cancer",
-    "text": "The Moon is in your sign on Christmas Day, so you are the heart of the gathering and a source of warmth for everyone. Accept love as you give it. Tip: enjoy yourself and don't fret over every detail."
+    "text": "After Christmas you think about money and spending, and find a clever way to organise your budget. Trust your worth and don't sell yourself short. Tip: note down this week's spending."
    },
    "fr": {
     "name": "Cancer",
-    "text": "La Lune est dans votre signe le jour de Noël : vous êtes le cœur de la réunion et une source de chaleur pour tous. Recevez l'amour comme vous le donnez. Conseil : profitez sans vous soucier de chaque détail."
+    "text": "Après Noël, vous pensez à l'argent et aux dépenses, et trouvez une façon astucieuse d'organiser votre budget. Croyez en votre valeur et ne vous sous-estimez pas. Conseil : notez les dépenses de la semaine."
    },
    "lucky_number": 2,
    "lucky_color": {
@@ -94,17 +94,17 @@
    "key": "leo",
    "ar": {
     "name": "برج الأسد",
-    "text": "يوم هادئ وروحاني في بدايته، ثم يدخل القمر برجك قبل منتصف الليل فتستعيد حيويتك. المشتري في برجك يزيد كرمك. نصيحة: شارك فرحة العيد مع شخص وحيد."
+    "text": "القمر في برجك إلى جانب المشتري، فأنت نجم السهرة ويومك مليء بالحيوية. انتبه لردّ فعل قوي من شخص قريب بسبب تقابل القمر مع بلوتو. نصيحة: استمتع دون أن تطغى على الآخرين."
    },
    "en": {
     "name": "Leo",
-    "text": "A quiet, spiritual start to the day, then the Moon enters your sign before midnight and your energy returns. Jupiter in your sign makes you more generous. Tip: share the joy of Christmas with someone who is alone."
+    "text": "The Moon is in your sign alongside Jupiter, so you are the star of the evening and your day is full of energy. Watch for a strong reaction from someone close, as the Moon opposes Pluto. Tip: enjoy yourself without overshadowing others."
    },
    "fr": {
     "name": "Lion",
-    "text": "Une journée qui commence calme et spirituelle, puis la Lune entre dans votre signe avant minuit et votre énergie revient. Jupiter dans votre signe vous rend plus généreux. Conseil : partagez la joie de Noël avec une personne seule."
+    "text": "La Lune est dans votre signe aux côtés de Jupiter : vous êtes la vedette de la soirée et votre journée déborde d'énergie. Attention à une réaction vive d'un proche, la Lune étant opposée à Pluton. Conseil : amusez-vous sans éclipser les autres."
    },
-   "lucky_number": 1,
+   "lucky_number": 9,
    "lucky_color": {
     "ar": "ذهبي",
     "en": "Gold",
@@ -115,57 +115,57 @@
    "key": "virgo",
    "ar": {
     "name": "برج العذراء",
-    "text": "الأصدقاء والعائلة الكبيرة يملؤون يومك، والمريخ في برجك يعطيك طاقة للاستقبال. لا تكن قاسياً في الحكم على الآخرين. نصيحة: ابتسم وتقبّل الاختلاف."
+    "text": "تحتاج إلى يوم هادئ تستعيد فيه طاقتك بعد العيد. المريخ في برجك يدفعك إلى العمل، لكن الراحة أولى اليوم. نصيحة: خصّص وقتاً لنفسك بعيداً عن الشاشات."
    },
    "en": {
     "name": "Virgo",
-    "text": "Friends and the wider family fill your day, and Mars in your sign gives you energy to host. Don't judge others too harshly. Tip: smile and accept differences."
+    "text": "You need a quiet day to recover your energy after Christmas. Mars in your sign pushes you to work, but rest comes first today. Tip: set aside time for yourself away from screens."
    },
    "fr": {
     "name": "Vierge",
-    "text": "Les amis et la grande famille remplissent votre journée, et Mars dans votre signe vous donne l'énergie de recevoir. Ne jugez pas les autres trop durement. Conseil : souriez et acceptez les différences."
+    "text": "Vous avez besoin d'une journée calme pour récupérer après Noël. Mars dans votre signe vous pousse à travailler, mais le repos passe d'abord aujourd'hui. Conseil : accordez-vous un moment loin des écrans."
    },
    "lucky_number": 4,
    "lucky_color": {
-    "ar": "أبيض",
-    "en": "White",
-    "fr": "Blanc"
+    "ar": "كحلي",
+    "en": "Navy blue",
+    "fr": "Bleu marine"
    }
   },
   {
    "key": "libra",
    "ar": {
     "name": "برج الميزان",
-    "text": "قد تفكّر في العمل حتى يوم العيد، فاترك ذلك جانباً. عطارد يدخل الجدي مساءً ويوضح لك خطوتك المهنية المقبلة. نصيحة: اقضِ اليوم كاملاً مع من تحب."
+    "text": "الأصدقاء يدعونك إلى لقاء أو سهرة، والأجواء مرحة. يوم مناسب للتواصل مع مجموعة جديدة. نصيحة: لبِّ الدعوة وارتدِ أجمل ما عندك."
    },
    "en": {
     "name": "Libra",
-    "text": "You may find yourself thinking about work even on Christmas Day, so set it aside. Mercury enters Capricorn this evening and clarifies your next career step. Tip: spend the whole day with the people you love."
+    "text": "Friends invite you to a get-together or an evening out, and the mood is cheerful. A good day to connect with a new group. Tip: say yes to the invitation and wear your best."
    },
    "fr": {
     "name": "Balance",
-    "text": "Vous pourriez penser au travail même le jour de Noël : mettez-le de côté. Mercure entre en Capricorne ce soir et éclaire votre prochaine étape professionnelle. Conseil : passez toute la journée avec ceux que vous aimez."
+    "text": "Des amis vous invitent à une rencontre ou une soirée, et l'ambiance est joyeuse. Une bonne journée pour rejoindre un nouveau groupe. Conseil : acceptez l'invitation et mettez votre plus belle tenue."
    },
    "lucky_number": 7,
    "lucky_color": {
-    "ar": "أزرق سماوي",
-    "en": "Sky blue",
-    "fr": "Bleu ciel"
+    "ar": "زهري",
+    "en": "Pink",
+    "fr": "Rose"
    }
   },
   {
    "key": "scorpio",
    "ar": {
     "name": "برج العقرب",
-    "text": "القمر في برج مائي يتناغم مع برجك، فالعيد يحمل لك سلاماً داخلياً وفرحاً صادقاً. الزهرة في برجك تجمّل لقاءاتك. نصيحة: شارك قصة أو ذكرى جميلة على المائدة."
+    "text": "عينك على أهدافك المهنية للسنة الجديدة، والقمر يضيء صورتك أمام الآخرين. الزهرة في برجك تسهّل عليك كسب الدعم. نصيحة: اكتب ثلاثة أهداف للعمل."
    },
    "en": {
     "name": "Scorpio",
-    "text": "The Moon in a fellow water sign brings you inner peace and real joy this Christmas. Venus in your sign makes your gatherings lovely. Tip: share a story or a fond memory at the table."
+    "text": "Your eye is on your career goals for the new year, and the Moon puts you in a good light with others. Venus in your sign makes it easy to win support. Tip: write down three work goals."
    },
    "fr": {
     "name": "Scorpion",
-    "text": "La Lune dans un signe d'eau ami vous apporte paix intérieure et joie sincère à Noël. Vénus dans votre signe embellit vos rencontres. Conseil : partagez une histoire ou un beau souvenir à table."
+    "text": "Vos objectifs professionnels pour la nouvelle année sont en ligne de mire, et la Lune vous met en valeur aux yeux des autres. Vénus dans votre signe vous aide à obtenir du soutien. Conseil : notez trois objectifs de travail."
    },
    "lucky_number": 8,
    "lucky_color": {
@@ -178,15 +178,15 @@
    "key": "sagittarius",
    "ar": {
     "name": "برج القوس",
-    "text": "عطارد يغادر برجك مساءً، فتنتقل أفكارك نحو المال والاستقرار. اليوم يوم مشاعر عميقة وكرم. نصيحة: قدّم هدية بسيطة لمن ساعدك هذه السنة."
+    "text": "القمر في برج ناري مثلك يوقظ رغبتك في السفر والمغامرة. خطّط لرحلة قصيرة أو زيارة مكان جديد. نصيحة: تأكّد من تفاصيل الحجز لأن عطارد في تربيع مع نبتون."
    },
    "en": {
     "name": "Sagittarius",
-    "text": "Mercury leaves your sign this evening, turning your thoughts to money and stability. Today is a day of deep feelings and generosity. Tip: give a small gift to someone who helped you this year."
+    "text": "The Moon in a fellow fire sign wakes your wish for travel and adventure. Plan a short trip or a visit somewhere new. Tip: double-check booking details, as Mercury squares Neptune."
    },
    "fr": {
     "name": "Sagittaire",
-    "text": "Mercure quitte votre signe ce soir et tourne vos pensées vers l'argent et la stabilité. Aujourd'hui est une journée d'émotions profondes et de générosité. Conseil : offrez un petit cadeau à quelqu'un qui vous a aidé cette année."
+    "text": "La Lune dans un signe de feu ami réveille votre envie de voyage et d'aventure. Prévoyez une courte escapade ou la visite d'un lieu nouveau. Conseil : vérifiez les détails de réservation, car Mercure est en carré avec Neptune."
    },
    "lucky_number": 3,
    "lucky_color": {
@@ -199,36 +199,36 @@
    "key": "capricorn",
    "ar": {
     "name": "برج الجدي",
-    "text": "القمر في البرج المقابل يجعل الشريك والعائلة محور العيد، ومساءً يدخل عطارد برجك فتتضح أفكارك وخططك. نصيحة: قل لمن تحب ماذا يعني لك."
+    "text": "عطارد في برجك في تربيع مع نبتون، فلا تتخذ قراراً مالياً كبيراً اليوم. حديث صريح حول مسألة مشتركة يريحك. نصيحة: أجّل التوقيع إلى الأسبوع المقبل."
    },
    "en": {
     "name": "Capricorn",
-    "text": "The Moon in your opposite sign makes your partner and family the centre of Christmas, and in the evening Mercury enters your sign and your thoughts and plans become clearer. Tip: tell the people you love what they mean to you."
+    "text": "Mercury in your sign squares Neptune, so don't make a big money decision today. An honest talk about a shared matter brings relief. Tip: put off signing until next week."
    },
    "fr": {
     "name": "Capricorne",
-    "text": "La Lune dans le signe opposé fait de votre partenaire et de votre famille le centre de Noël, et le soir Mercure entre dans votre signe : vos idées et vos projets s'éclaircissent. Conseil : dites à ceux que vous aimez ce qu'ils représentent pour vous."
+    "text": "Mercure dans votre signe est en carré avec Neptune : ne prenez pas de grande décision financière aujourd'hui. Une discussion franche sur une question commune vous soulage. Conseil : reportez la signature à la semaine prochaine."
    },
    "lucky_number": 10,
    "lucky_color": {
-    "ar": "بني",
-    "en": "Brown",
-    "fr": "Marron"
+    "ar": "رمادي",
+    "en": "Grey",
+    "fr": "Gris"
    }
   },
   {
    "key": "aquarius",
    "ar": {
     "name": "برج الدلو",
-    "text": "يوم مناسب للراحة بعد تعب التحضيرات، فلا تُكثر من الطعام والسهر. لفتة صغيرة منك تفرح أحد أفراد العائلة. نصيحة: امشِ قليلاً بعد الغداء."
+    "text": "القمر في البرج المقابل يقابل بلوتو في برجك، فالعلاقات في الواجهة وقد تظهر مشاعر قوية. استمع للشريك بقلب مفتوح. نصيحة: ابتعد عن الغيرة والمقارنات."
    },
    "en": {
     "name": "Aquarius",
-    "text": "A good day to rest after all the preparations, so go easy on the food and late nights. A small gesture from you delights a family member. Tip: take a short walk after lunch."
+    "text": "The Moon in your opposite sign faces Pluto in your sign, so relationships take centre stage and strong feelings may surface. Listen to your partner with an open heart. Tip: steer clear of jealousy and comparisons."
    },
    "fr": {
     "name": "Verseau",
-    "text": "Une bonne journée pour vous reposer après les préparatifs : allez-y doucement avec la nourriture et les veillées. Un petit geste de votre part réjouit un membre de la famille. Conseil : marchez un peu après le déjeuner."
+    "text": "La Lune dans le signe opposé fait face à Pluton dans votre signe : les relations sont au premier plan et des émotions fortes peuvent surgir. Écoutez votre partenaire le cœur ouvert. Conseil : évitez la jalousie et les comparaisons."
    },
    "lucky_number": 11,
    "lucky_color": {
@@ -241,21 +241,21 @@
    "key": "pisces",
    "ar": {
     "name": "برج الحوت",
-    "text": "القمر في برج مائي يملأ عيدك فرحاً ورومانسية، والأولاد يضحكون من حولك. استمتع بكل لحظة دون تفكير في الغد. نصيحة: غنِّ ترنيمة العيد مع العائلة."
+    "text": "يوم مناسب لاستعادة روتينك والاهتمام بصحتك بعد أيام العيد. الأحلام قد تحمل رسائل، لكن لا تبنِ عليها قرارات. نصيحة: اشرب شاياً دافئاً واسترخِ."
    },
    "en": {
     "name": "Pisces",
-    "text": "The Moon in a fellow water sign fills your Christmas with joy and romance, with children laughing around you. Enjoy every moment without thinking about tomorrow. Tip: sing a Christmas carol with the family."
+    "text": "A good day to get your routine back and look after your health after the holidays. Dreams may carry messages, but don't base decisions on them. Tip: have a warm tea and relax."
    },
    "fr": {
     "name": "Poissons",
-    "text": "La Lune dans un signe d'eau ami remplit votre Noël de joie et de romantisme, avec des rires d'enfants autour de vous. Profitez de chaque instant sans penser à demain. Conseil : chantez un chant de Noël en famille."
+    "text": "Une bonne journée pour retrouver votre rythme et soigner votre santé après les fêtes. Les rêves peuvent porter des messages, mais n'y fondez pas vos décisions. Conseil : buvez un thé chaud et détendez-vous."
    },
-   "lucky_number": 7,
+   "lucky_number": 12,
    "lucky_color": {
-    "ar": "مرجاني",
-    "en": "Coral",
-    "fr": "Corail"
+    "ar": "أبيض",
+    "en": "White",
+    "fr": "Blanc"
    }
   }
  ]
