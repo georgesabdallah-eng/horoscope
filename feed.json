@@ -1,66 +1,66 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sky": {
-  "ar": "سنة سعيدة! يبدأ العام وعطارد يلتقي الشمس في برج الجدي، فتتّضح النوايا ويحين وقت الأهداف الجديدة، ويتناغم مع المريخ فيدعم البدايات العملية. القمر في الميزان صباحاً ثم يدخل العقرب ظهراً، فيتحوّل المزاج من الخفة إلى العمق.",
-  "en": "Happy New Year! The year begins with Mercury meeting the Sun in Capricorn, so intentions become clear and it's time for new goals, and its harmony with Mars supports practical new starts. The Moon is in Libra in the morning and enters Scorpio around midday, so the mood turns from light to deep.",
-  "fr": "Bonne année ! L'année commence avec Mercure qui rejoint le Soleil en Capricorne : les intentions s'éclaircissent et c'est le moment de nouveaux objectifs, et son harmonie avec Mars soutient les débuts concrets. La Lune est en Balance le matin puis entre en Scorpion vers midi : l'humeur passe de la légèreté à la profondeur."
+  "ar": "القمر في برج العقرب يتناغم مع الشمس وعطارد في الجدي ومع المريخ، فيمنح السبت تركيزاً وعزيمة وحديثاً صريحاً. لكن الزهرة في العقرب في تربيع مع المشتري، فاحذر المبالغة في الصرف أو في الوعود العاطفية.",
+  "en": "The Moon in Scorpio works with the Sun and Mercury in Capricorn and with Mars, giving Saturday focus, drive and frank conversation. But Venus in Scorpio squares Jupiter, so beware of overspending or over-promising in love.",
+  "fr": "La Lune en Scorpion s'accorde avec le Soleil et Mercure en Capricorne et avec Mars : ce samedi est placé sous le signe de la concentration, de la détermination et des échanges francs. Mais Vénus en Scorpion est en carré avec Jupiter : gare aux excès de dépenses ou de promesses sentimentales."
  },
  "signs": [
   {
    "key": "aries",
    "ar": {
     "name": "برج الحمل",
-    "text": "سنة جديدة تبدأ وزحل في برجك يطلب منك التزاماً جاداً بهدف واحد. اختر هدفك بعناية وابدأ بخطوة صغيرة اليوم. نصيحة: اكتب هدفك وضعه أمامك."
+    "text": "مسألة مالية مشتركة تتّضح، والقمر يتناغم مع المريخ فيساعدك على حلّها بحزم. نصيحة: لا تُقرض مالاً اليوم."
    },
    "en": {
     "name": "Aries",
-    "text": "A new year begins, and Saturn in your sign asks you to commit seriously to one goal. Choose it carefully and take a small step today. Tip: write your goal down and put it where you can see it."
+    "text": "A shared money matter becomes clearer, and the Moon works with Mars to help you settle it firmly. Tip: don't lend money today."
    },
    "fr": {
     "name": "Bélier",
-    "text": "Une nouvelle année commence, et Saturne dans votre signe vous demande de vous engager sérieusement pour un objectif. Choisissez-le avec soin et faites un petit pas aujourd'hui. Conseil : écrivez votre objectif et affichez-le devant vous."
+    "text": "Une question d'argent commune s'éclaircit, et la Lune s'accorde avec Mars pour vous aider à la régler fermement. Conseil : ne prêtez pas d'argent aujourd'hui."
    },
-   "lucky_number": 1,
+   "lucky_number": 9,
    "lucky_color": {
-    "ar": "أحمر",
-    "en": "Red",
-    "fr": "Rouge"
+    "ar": "برتقالي",
+    "en": "Orange",
+    "fr": "Orange"
    }
   },
   {
    "key": "taurus",
    "ar": {
     "name": "برج الثور",
-    "text": "تبدأ السنة بهدوء وثبات، والشمس وعطارد في الجدي يتناغمان مع برجك. أفكار السفر أو التعلّم تبدو واعدة. نصيحة: خطّط لشيء جديد تتعلّمه هذا العام."
+    "text": "القمر في البرج المقابل يضع الشريك في الواجهة، والزهرة حاكمة برجك في تربيع مع المشتري. لا تعد بأكثر مما تستطيع. نصيحة: وقت بسيط معاً أجمل من هدية غالية."
    },
    "en": {
     "name": "Taurus",
-    "text": "You start the year calm and steady, with the Sun and Mercury in Capricorn in harmony with your sign. Ideas about travel or learning look promising. Tip: plan something new to learn this year."
+    "text": "The Moon in your opposite sign puts your partner in the spotlight, and Venus, your ruler, squares Jupiter. Don't promise more than you can give. Tip: simple time together beats an expensive gift."
    },
    "fr": {
     "name": "Taureau",
-    "text": "Vous commencez l'année calme et stable, avec le Soleil et Mercure en Capricorne en harmonie avec votre signe. Les idées de voyage ou d'apprentissage semblent prometteuses. Conseil : prévoyez quelque chose de nouveau à apprendre cette année."
+    "text": "La Lune dans le signe opposé met votre partenaire en lumière, et Vénus, votre maître, est en carré avec Jupiter. Ne promettez pas plus que vous ne pouvez donner. Conseil : un moment simple à deux vaut mieux qu'un cadeau coûteux."
    },
    "lucky_number": 6,
    "lucky_color": {
-    "ar": "أخضر",
-    "en": "Green",
-    "fr": "Vert"
+    "ar": "زهري",
+    "en": "Pink",
+    "fr": "Rose"
    }
   },
   {
    "key": "gemini",
    "ar": {
     "name": "برج الجوزاء",
-    "text": "عطارد حاكم برجك يلتقي الشمس، فتبدأ السنة بفكرة واضحة حول المال أو الشراكات. القمر في الميزان صباحاً يجعل الزيارات ممتعة. نصيحة: استمتع بأول يوم دون التزامات."
+    "text": "تعود إلى روتينك بعد العطلة بتركيز جيد، والقمر يتناغم مع عطارد حاكم برجك. يوم مناسب لترتيب جدول الأسبوع. نصيحة: ابدأ بعادة صحية جديدة."
    },
    "en": {
     "name": "Gemini",
-    "text": "Mercury, your ruler, meets the Sun, so you start the year with a clear idea about money or partnerships. The Moon in Libra in the morning makes visits enjoyable. Tip: enjoy the first day free of commitments."
+    "text": "You return to your routine after the holidays with good focus, as the Moon works with Mercury, your ruler. A good day to plan the week ahead. Tip: start a new healthy habit."
    },
    "fr": {
     "name": "Gémeaux",
-    "text": "Mercure, votre maître, rejoint le Soleil : vous commencez l'année avec une idée claire sur l'argent ou les partenariats. La Lune en Balance le matin rend les visites agréables. Conseil : profitez du premier jour sans contraintes."
+    "text": "Vous retrouvez votre rythme après les fêtes avec une bonne concentration, la Lune s'accordant avec Mercure, votre maître. Une bonne journée pour organiser la semaine. Conseil : adoptez une nouvelle habitude saine."
    },
    "lucky_number": 5,
    "lucky_color": {
@@ -73,15 +73,15 @@
    "key": "cancer",
    "ar": {
     "name": "برج السرطان",
-    "text": "الشمس وعطارد في البرج المقابل يضعان الشريك والعلاقات في قلب السنة الجديدة. حديث صادق حول المستقبل يقرّبكما. نصيحة: ضعا هدفاً مشتركاً."
+    "text": "القمر في برج مائي مثلك يمنحك فرحاً وإبداعاً، والحب حاضر في التفاصيل. نصيحة: اقضِ السبت في نشاط ممتع مع من تحب."
    },
    "en": {
     "name": "Cancer",
-    "text": "The Sun and Mercury in your opposite sign put your partner and relationships at the heart of the new year. An honest talk about the future brings you closer. Tip: set a shared goal together."
+    "text": "The Moon in a fellow water sign brings you joy and creativity, and love shows in the details. Tip: spend Saturday doing something fun with someone you love."
    },
    "fr": {
     "name": "Cancer",
-    "text": "Le Soleil et Mercure dans le signe opposé placent votre partenaire et vos relations au cœur de la nouvelle année. Une discussion sincère sur l'avenir vous rapproche. Conseil : fixez-vous un objectif commun."
+    "text": "La Lune dans un signe d'eau ami vous apporte joie et créativité, et l'amour se niche dans les détails. Conseil : passez le samedi à faire quelque chose d'agréable avec l'être aimé."
    },
    "lucky_number": 2,
    "lucky_color": {
@@ -94,17 +94,17 @@
    "key": "leo",
    "ar": {
     "name": "برج الأسد",
-    "text": "المشتري في برجك يتناغم مع القمر، فتبدأ السنة بتفاؤل وكرم. هدف صحي أو رياضي يناسبك الآن. نصيحة: ابدأ بعادة صغيرة تستمر عليها."
+    "text": "المشتري في برجك في تربيع مع الزهرة، فقد تغريك فكرة شراء شيء كبير للبيت. فكّر مرتين. نصيحة: قارن الأسعار قبل الدفع."
    },
    "en": {
     "name": "Leo",
-    "text": "Jupiter in your sign works with the Moon, so you start the year with optimism and generosity. A health or fitness goal suits you now. Tip: begin with a small habit you can keep up."
+    "text": "Jupiter in your sign squares Venus, so you may be tempted to buy something big for the house. Think twice. Tip: compare prices before paying."
    },
    "fr": {
     "name": "Lion",
-    "text": "Jupiter dans votre signe s'accorde avec la Lune : vous commencez l'année avec optimisme et générosité. Un objectif de santé ou de sport vous convient maintenant. Conseil : commencez par une petite habitude que vous pourrez tenir."
+    "text": "Jupiter dans votre signe est en carré avec Vénus : vous pourriez être tenté d'acheter quelque chose de gros pour la maison. Réfléchissez à deux fois. Conseil : comparez les prix avant de payer."
    },
-   "lucky_number": 9,
+   "lucky_number": 1,
    "lucky_color": {
     "ar": "ذهبي",
     "en": "Gold",
@@ -115,15 +115,15 @@
    "key": "virgo",
    "ar": {
     "name": "برج العذراء",
-    "text": "المريخ في برجك يتناغم مع الشمس وعطارد، فتبدأ السنة بطاقة وإبداع. مشروع شخصي أو هواية جديدة يستحقان وقتك. نصيحة: خصّص ساعة اليوم لما تحب."
+    "text": "المريخ في برجك يتناغم مع القمر، فكلامك قوي ومقنع. يوم مناسب لاتصال مهم أو رسالة كنت تؤجّلها. نصيحة: قل ما تريد بوضوح ولطف."
    },
    "en": {
     "name": "Virgo",
-    "text": "Mars in your sign works with the Sun and Mercury, so you start the year with energy and creativity. A personal project or new hobby deserves your time. Tip: set aside an hour today for what you love."
+    "text": "Mars in your sign works with the Moon, so your words are strong and convincing. A good day for an important call or a message you've been putting off. Tip: say what you want clearly and kindly."
    },
    "fr": {
     "name": "Vierge",
-    "text": "Mars dans votre signe s'accorde avec le Soleil et Mercure : vous commencez l'année avec énergie et créativité. Un projet personnel ou un nouveau loisir mérite votre temps. Conseil : consacrez aujourd'hui une heure à ce que vous aimez."
+    "text": "Mars dans votre signe s'accorde avec la Lune : vos paroles sont fortes et convaincantes. Une bonne journée pour un appel important ou un message que vous repoussiez. Conseil : dites ce que vous voulez avec clarté et douceur."
    },
    "lucky_number": 4,
    "lucky_color": {
@@ -136,36 +136,36 @@
    "key": "libra",
    "ar": {
     "name": "برج الميزان",
-    "text": "القمر في برجك صباح أول يوم من السنة، فتبدأ بابتسامة. بعد الظهر يتحوّل اهتمامك إلى المال والاستقرار. نصيحة: ضع خطة ادّخار بسيطة."
+    "text": "تفكّر في المال بعد مصاريف الأعياد، والقمر في العقرب يساعدك على رؤية الصورة كاملة. نصيحة: ضع حداً للمصروف هذا الشهر."
    },
    "en": {
     "name": "Libra",
-    "text": "The Moon is in your sign on the morning of New Year's Day, so you start with a smile. In the afternoon your attention turns to money and security. Tip: make a simple savings plan."
+    "text": "You think about money after the holiday spending, and the Moon in Scorpio helps you see the full picture. Tip: set a spending limit for this month."
    },
    "fr": {
     "name": "Balance",
-    "text": "La Lune est dans votre signe le matin du Nouvel An : vous commencez avec le sourire. L'après-midi, votre attention se tourne vers l'argent et la sécurité. Conseil : établissez un plan d'épargne simple."
+    "text": "Vous pensez à l'argent après les dépenses des fêtes, et la Lune en Scorpion vous aide à voir l'ensemble. Conseil : fixez une limite de dépenses pour ce mois."
    },
    "lucky_number": 7,
    "lucky_color": {
-    "ar": "أزرق سماوي",
-    "en": "Sky blue",
-    "fr": "Bleu ciel"
+    "ar": "ليلكي",
+    "en": "Lilac",
+    "fr": "Lilas"
    }
   },
   {
    "key": "scorpio",
    "ar": {
     "name": "برج العقرب",
-    "text": "القمر يدخل برجك ظهراً ويقترب من الزهرة، فتشعر بقوة وجاذبية مع بداية السنة. أمنياتك تبدو قابلة للتحقيق. نصيحة: اختر أمنية واحدة واعمل لها."
+    "text": "القمر والزهرة في برجك، فأنت في أوج جاذبيتك وتعرف ما تريد. لكن تربيع الزهرة مع المشتري يدعوك إلى الاعتدال. نصيحة: دلّل نفسك دون إسراف."
    },
    "en": {
     "name": "Scorpio",
-    "text": "The Moon enters your sign around midday and draws close to Venus, so you feel strong and attractive as the year begins. Your wishes look within reach. Tip: choose one wish and work towards it."
+    "text": "The Moon and Venus are in your sign, so you're at your most magnetic and know what you want. But Venus's square with Jupiter calls for moderation. Tip: treat yourself without overdoing it."
    },
    "fr": {
     "name": "Scorpion",
-    "text": "La Lune entre dans votre signe vers midi et se rapproche de Vénus : vous vous sentez fort et séduisant en ce début d'année. Vos vœux semblent à portée de main. Conseil : choisissez un vœu et travaillez à le réaliser."
+    "text": "La Lune et Vénus sont dans votre signe : vous êtes au sommet de votre charme et savez ce que vous voulez. Mais le carré Vénus-Jupiter invite à la modération. Conseil : faites-vous plaisir sans excès."
    },
    "lucky_number": 8,
    "lucky_color": {
@@ -178,15 +178,15 @@
    "key": "sagittarius",
    "ar": {
     "name": "برج القوس",
-    "text": "تبدأ السنة بالتفكير في المال وما تريد تحقيقه مادياً. الأصدقاء يتمنّون لك الخير ويحملون أخباراً سارة. نصيحة: اكتب خطة مالية واقعية."
+    "text": "تحتاج إلى يوم هادئ لتستعيد طاقتك بعد أسبوع الاحتفالات. حدسك يرشدك إلى ما يهمّك حقاً هذا العام. نصيحة: خصّص وقتاً للقراءة أو التأمل."
    },
    "en": {
     "name": "Sagittarius",
-    "text": "You start the year thinking about money and what you want to achieve materially. Friends send good wishes and happy news. Tip: write a realistic financial plan."
+    "text": "You need a quiet day to recover after a week of celebrations. Your intuition points you to what really matters to you this year. Tip: set aside time to read or reflect."
    },
    "fr": {
     "name": "Sagittaire",
-    "text": "Vous commencez l'année en pensant à l'argent et à ce que vous voulez réaliser matériellement. Vos amis vous adressent leurs vœux et de bonnes nouvelles. Conseil : rédigez un plan financier réaliste."
+    "text": "Vous avez besoin d'une journée calme pour récupérer après une semaine de fêtes. Votre intuition vous guide vers ce qui compte vraiment cette année. Conseil : prenez du temps pour lire ou méditer."
    },
    "lucky_number": 3,
    "lucky_color": {
@@ -199,36 +199,36 @@
    "key": "capricorn",
    "ar": {
     "name": "برج الجدي",
-    "text": "عطارد يلتقي الشمس في برجك، فتبدأ السنة بوضوح كبير حول ما تريد. هذا يومك لتعلن أهدافك. نصيحة: شارك خطتك مع شخص يدعمك."
+    "text": "القمر يتناغم مع الشمس وعطارد في برجك، فالأصدقاء يدعمون خططك ويقدّمون أفكاراً مفيدة. نصيحة: اقبل المساعدة حين تُعرض عليك."
    },
    "en": {
     "name": "Capricorn",
-    "text": "Mercury meets the Sun in your sign, so you start the year with great clarity about what you want. This is your day to set out your goals. Tip: share your plan with someone who supports you."
+    "text": "The Moon works with the Sun and Mercury in your sign, so friends back your plans and offer useful ideas. Tip: accept help when it's offered."
    },
    "fr": {
     "name": "Capricorne",
-    "text": "Mercure rejoint le Soleil dans votre signe : vous commencez l'année avec une grande clarté sur ce que vous voulez. C'est votre jour pour annoncer vos objectifs. Conseil : partagez votre plan avec quelqu'un qui vous soutient."
+    "text": "La Lune s'accorde avec le Soleil et Mercure dans votre signe : vos amis soutiennent vos projets et proposent des idées utiles. Conseil : acceptez l'aide quand on vous la propose."
    },
    "lucky_number": 10,
    "lucky_color": {
-    "ar": "بني",
-    "en": "Brown",
-    "fr": "Marron"
+    "ar": "رمادي",
+    "en": "Grey",
+    "fr": "Gris"
    }
   },
   {
    "key": "aquarius",
    "ar": {
     "name": "برج الدلو",
-    "text": "القمر في تربيع مع بلوتو في برجك، فقد تشعر برغبة في تغيير كبير. خذ وقتك قبل القرار. نصيحة: ابدأ السنة بالراحة لا بالضغط."
+    "text": "العمل يعود إلى الواجهة، وقد يطلب منك مسؤول التزاماً للسنة الجديدة. القمر في العقرب يعطيك التركيز. نصيحة: لا تقبل أكثر مما تقدر عليه."
    },
    "en": {
     "name": "Aquarius",
-    "text": "The Moon squares Pluto in your sign, so you may feel the urge for a big change. Take your time before deciding. Tip: start the year with rest, not pressure."
+    "text": "Work comes back to the fore, and someone in charge may ask for a commitment for the new year. The Moon in Scorpio gives you focus. Tip: don't take on more than you can handle."
    },
    "fr": {
     "name": "Verseau",
-    "text": "La Lune est en carré avec Pluton dans votre signe : vous pourriez ressentir le besoin d'un grand changement. Prenez votre temps avant de décider. Conseil : commencez l'année par le repos, pas par la pression."
+    "text": "Le travail revient au premier plan, et un responsable pourrait vous demander un engagement pour la nouvelle année. La Lune en Scorpion vous donne de la concentration. Conseil : n'acceptez pas plus que vous ne pouvez assumer."
    },
    "lucky_number": 11,
    "lucky_color": {
@@ -241,21 +241,21 @@
    "key": "pisces",
    "ar": {
     "name": "برج الحوت",
-    "text": "الأصدقاء يملؤون أول يوم من السنة بالدفء، ودخول القمر برج العقرب بعد الظهر يناسب طبيعتك الحالمة. نصيحة: انضمّ إلى نشاط جماعي يسعدك."
+    "text": "القمر في برج مائي مثلك يفتح أمامك أفقاً جديداً، وقد تفكّر في رحلة أو دراسة. نصيحة: ابحث عن خطوة أولى صغيرة نحو حلمك."
    },
    "en": {
     "name": "Pisces",
-    "text": "Friends fill the first day of the year with warmth, and the Moon entering Scorpio in the afternoon suits your dreamy nature. Tip: join a group activity that makes you happy."
+    "text": "The Moon in a fellow water sign opens a new horizon for you, and you may think about a trip or studying. Tip: look for a small first step towards the dream."
    },
    "fr": {
     "name": "Poissons",
-    "text": "Les amis remplissent de chaleur le premier jour de l'année, et l'entrée de la Lune en Scorpion l'après-midi convient à votre nature rêveuse. Conseil : participez à une activité de groupe qui vous rend heureux."
+    "text": "La Lune dans un signe d'eau ami vous ouvre un nouvel horizon, et vous pourriez penser à un voyage ou à des études. Conseil : cherchez un petit premier pas vers ce rêve."
    },
    "lucky_number": 12,
    "lucky_color": {
-    "ar": "أبيض",
-    "en": "White",
-    "fr": "Blanc"
+    "ar": "أخضر بحري",
+    "en": "Sea green",
+    "fr": "Vert d’eau"
    }
   }
  ]
